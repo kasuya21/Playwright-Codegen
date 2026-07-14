@@ -2,8 +2,7 @@ import { test, expect } from "@playwright/test";
 
 test("test", async ({ page }) => {
   await page.goto("https://www.calculator.net/bmi-calculator.html");
-  await page.locator("#cheightmeter").click();
-  await page.locator("#cheightmeter").fill("168");
+  await page.locator("#cheightmeter:visible").fill("168");
   await page.locator("#ckg").dblclick();
   await page.locator("#ckg").fill("52");
   await page.locator("#cage").dblclick();
